@@ -1,9 +1,13 @@
 [package]
-name = "common_ron"
+name = "bezotcorp-ron"
 version = "0.1.0"
 edition = "2024"
-description = "Common RON utilities for reading and writing RON files"
+description = "RON file and string deserialization with file serialization for Serde-compatible Rust types."
 license = "Apache-2.0"
+repository = "https://github.com/BezotCorp/bezotcorp-ron"
+readme = "README.md"
+keywords = ["ron", "serde", "serialization", "configuration"]
+categories = ["encoding", "filesystem"]
 
 [dependencies]
 ron = { version = "0.12", features = ["default"] }
