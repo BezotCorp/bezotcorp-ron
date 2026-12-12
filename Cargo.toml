@@ -1,0 +1,11 @@
+[package]
+name = "common_ron"
+version = "0.1.0"
+edition = "2024"
+description = "Common RON utilities for reading and writing RON files"
+license = "Apache-2.0"
+
+[dependencies]
+ron = { version = "0.12", features = ["default"] }
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
